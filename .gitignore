@@ -20,7 +20,12 @@ out/
 .env.test.local
 .env.production.local
 
-# IDE
+# IDE - Windsurf (может содержать credentials и токены)
+.windsurf/
+# Сохраняем workflows в git (они не содержат чувствительных данных)
+!.windsurf/workflows/
+
+# IDE - Other
 .vscode/
 .idea/
 *.swp
@@ -59,3 +64,8 @@ env/
 .cache/
 .parcel-cache/
 .eslintcache
+
+# Spec-Kit
+# Раскомментируйте строки ниже, если не хотите коммитить спецификации
+# specs/
+# .specify/memory/
