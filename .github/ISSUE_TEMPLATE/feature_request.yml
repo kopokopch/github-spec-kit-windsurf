@@ -1,0 +1,102 @@
+name: 💡 Feature Request
+description: Предложить новую функцию или улучшение
+title: "[FEATURE]: "
+labels: ["enhancement"]
+assignees: []
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Спасибо за предложение новой функции!
+        
+  - type: textarea
+    id: problem
+    attributes:
+      label: Описание проблемы
+      description: Четкое и краткое описание проблемы, которую решает эта функция
+      placeholder: Мне всегда неудобно, когда...
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Предлагаемое решение
+      description: Четкое и краткое описание того, что вы хотите видеть
+      placeholder: Я хотел бы, чтобы...
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Альтернативы
+      description: Опишите любые альтернативные решения или функции, которые вы рассматривали
+      placeholder: Я также думал о...
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Приоритет
+      description: Насколько важна для вас эта функция?
+      options:
+        - Low (было бы хорошо иметь)
+        - Medium (улучшит работу)
+        - High (критически важно)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Область применения
+      description: Какую часть проекта это затрагивает?
+      options:
+        - UI/UX
+        - Backend
+        - API
+        - Documentation
+        - Testing
+        - DevOps
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: use-cases
+    attributes:
+      label: Сценарии использования
+      description: Опишите конкретные сценарии, где эта функция будет полезна
+      placeholder: |
+        1. Когда пользователь...
+        2. В случае если...
+    validations:
+      required: true
+
+  - type: textarea
+    id: mockups
+    attributes:
+      label: Макеты / Примеры
+      description: Если применимо, добавьте макеты или примеры того, как должна работать функция
+      placeholder: Вставьте изображения или ссылки здесь...
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Дополнительный контекст
+      description: Добавьте любой другой контекст или скриншоты о запросе функции здесь
+      placeholder: Любая дополнительная информация...
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Подтверждение
+      description: Перед отправкой, пожалуйста, подтвердите следующее
+      options:
+        - label: Я искал существующие feature requests и не нашел похожих
+          required: true
+        - label: Эта функция соответствует целям проекта
+          required: true
+        - label: Я готов помочь с реализацией этой функции
+          required: false

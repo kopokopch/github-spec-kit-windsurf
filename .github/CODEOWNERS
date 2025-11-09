@@ -1,0 +1,24 @@
+# Этот файл определяет владельцев кода для автоматического запроса ревью
+# Подробнее: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+# Глобальные владельцы (будут запрошены для всех изменений)
+* @owner-username
+
+# Владельцы документации
+/docs/ @docs-team
+
+# Владельцы GitHub workflows
+/.github/ @devops-team
+
+# Владельцы конфигурационных файлов
+*.yml @devops-team
+*.yaml @devops-team
+*.json @devops-team
+
+# Владельцы исходного кода
+/src/ @dev-team
+
+# Владельцы тестов
+/tests/ @qa-team
+*.test.* @qa-team
+*.spec.* @qa-team
